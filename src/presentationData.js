@@ -1,7 +1,7 @@
 const presentationData = [
     {
-        title: "The Philosophy Of...",
-        content: "Your Name",
+        title: "Chủ nghĩa duy vật biện chứng",
+        content: "Group 2",
     },
     {
         title: "Introduction",
