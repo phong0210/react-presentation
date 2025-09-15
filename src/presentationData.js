@@ -4,7 +4,7 @@ const presentationData = [
         content: "Group 2",
     },
     {
-        title: "Introduction",
+        title: "Khái niệm “Ý THỨC”?",
         content: "This is where you introduce your topic. Briefly outline the main arguments or points you will be discussing. Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
     },
     {
